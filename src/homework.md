@@ -1,11 +1,20 @@
--Create Repository
--Initialise Repository
--node_modules, Package.json, package-lock.json
--install express
--create server
--listen to port 7777
--write request handlers for /test , /hello
--install nodemon and update scripts insdie package.json
--What are Dependencies
--what is the use of "-g" while
--Difference between caret and tilde ( ^ VS ~)
+- Create Repository
+- Initialise Repository // npm init
+- node_modules, Package.json, package-lock.json
+- install express
+- create server
+- listen to port 7777
+- write request handlers for /test , /hello
+- install nodemon and update scripts insdie package.json
+- What are Dependencies
+- what is the use of "-g" while
+- Difference between caret and tilde ( ^ VS ~)
+
+- initialize git // git init
+- .gitignore
+- Create a remote repo on github
+- Push all the code to remote origin
+- Play with routes extensions ex. /hello, / , /hello2, /test
+- order of the routes matters alot
+- Install Postman app and a make a workspace/collection > test API call
+- Write Logic to handle GET, POST, PATCH, DELETE API calls and test on Postman
