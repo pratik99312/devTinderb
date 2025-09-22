@@ -1,0 +1,11 @@
+-Create Repository
+-Initialise Repository
+-node_modules, Package.json, package-lock.json
+-install express
+-create server
+-listen to port 7777
+-write request handlers for /test , /hello
+-install nodemon and update scripts insdie package.json
+-What are Dependencies
+-what is the use of "-g" while
+-Difference between caret and tilde ( ^ VS ~)
