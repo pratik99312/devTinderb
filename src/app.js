@@ -2,26 +2,22 @@ const express = require("express");
 
 const app = express();
 
-const { adminAuth, userAuth } = require("./middlewares/auth");
-
-// handle Auth Middleware for only GET requests GET, POST, ...requests
-app.use("/admin", adminAuth);
-
-app.get("/user/login", (req, res) => {
-  res.send("User Logged in Successfully");
+app.get("/getUserData", (req, res) => {
+  try {
+   
+    // Logic of DB call and get user Data
+    throw new Error("segh;JNG");
+    res.send("User Data Sent")
+  } catch (error) {
+    res.status(500).send("Some Error contact support team");
+  }
 });
 
-app.get("/user/data", userAuth, (req, res) => {
-  res.send("User Data Sent");
-});
-
-app.get("/admin/getAllData", (req, res) => {
-  // Logic of Checking if the request is authorised
-  res.send("All Data Sent");
-});
-
-app.get("/admin/deleteUser", (req, res) => {
-  res.send("Deleted a user");
+app.use("/", (err, req, res, next) => {
+  if (err) {
+    // log your errors
+    res.status(500).send("Some Error contact team");
+  }
 });
 
 app.listen(7777, () => {

@@ -31,3 +31,4 @@
 - Difference Between app.use Vs app.all
 - write dummy auth middleware for admin
 - write a dummy auth middleware for all users routes, except /user/login
+- Error Handling using app.use("/",(err,req,res,next)=>{})
