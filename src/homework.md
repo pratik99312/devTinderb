@@ -18,7 +18,16 @@
 - order of the routes matters alot
 - Install Postman app and a make a workspace/collection > test API call
 - Write Logic to handle GET, POST, PATCH, DELETE API calls and test on Postman
-- Explore Routing and use of ?, + , (), * in the routes
-- use of regex in routes /a/ , /.*fly$/
+- Explore Routing and use of ?, + , (), \* in the routes
+- use of regex in routes /a/ , /.\*fly$/
 - Reading the query params in the routes
 - Reading the dynamic routes
+
+- Handling multiple route handlers
+- next()
+- next function and errors along with res.send()
+- what is a middleware? why do we need it?
+- How express JS basically handles requests behind the scenes
+- Difference Between app.use Vs app.all
+- write dummy auth middleware for admin
+- write a dummy auth middleware for all users routes, except /user/login
